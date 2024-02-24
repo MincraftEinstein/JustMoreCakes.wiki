@@ -6,6 +6,10 @@
 - Items
   - [[Cream Cheese]]
   - [[Cake Spatula]]
+- Effects
+  - [[Bouncing]]
+  - [[Freezing]]
+  - [[Stealth]]
 - Data Packs
   - [[Cake Effects]]
   - [[Cake Eaten Advancement Trigger]]
