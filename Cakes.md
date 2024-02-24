@@ -1,5 +1,6 @@
 ## Obtaining
 ### Breaking
+Breaking a cake will drop nothing even with silk touch. Breaking candle cake will drop the of the type candle that was on it
 
 ### Baking
 <details>
@@ -78,6 +79,7 @@ Using a candle on an uneaten cake even a tiered one will create a candle cake of
 Using a flint and steel, a fire charge, or a flaming projectile on an unlit candle cake will light the candle. Interacting with specifically a candle on a cake (not the actual cake) will extinguish the candle if it is lit
 
 ### Stacked/Tiered Cakes
+Using a cake item on an uneaten placed cake of the same type will cause the placed cake to be stacked creating a two tiered cake, using a cake item of the same type again will turn the two tiered cake into a three tiered cake
 
 ## Gallery
 
