@@ -13,5 +13,6 @@
 - Data Packs
   - [[Cake Effects]]
   - [[Cake Eaten Advancement Trigger]]
-- [[Cake Baker]]
-- [[Cake Bakery]]
+- Miscellaneous
+  - [[Cake Baker]]
+  - [[Cake Bakery]]
