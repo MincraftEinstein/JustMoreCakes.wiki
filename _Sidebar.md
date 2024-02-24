@@ -1,4 +1,13 @@
 - [[Home]]
-# Blocks
-- [[Cakes]]
-# Items
+- Blocks
+  - [[Cakes]]
+  - [[Cake Oven]]
+  - [[Cake Stand]]
+- Items
+  - [[Cream Cheese]]
+  - [[Cake Spatula]]
+- Data Packs
+  - [[Cake Effects]]
+  - [[Cake Eaten Advancement Trigger]]
+- [[Cake Baker]]
+- [[Cake Bakery]]
